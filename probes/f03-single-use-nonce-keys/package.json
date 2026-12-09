@@ -7,6 +7,6 @@
     "probe": "forge build --quiet --root ../f04-signer-not-sender && node probe.ts"
   },
   "dependencies": {
-    "viem": "^2.57.7"
+    "viem": "^2.58.10"
   }
 }
